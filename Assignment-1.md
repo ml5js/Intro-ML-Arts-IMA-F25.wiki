@@ -8,4 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [post title](post url)
  - Yining - [my homework](www.1023.io)
- - Jane- [my homework] (https://www.notion.so/Week-1-26594660e84280deb870d5773e8f909a?source=copy_link)
+ - Jane - [my homework] (url)
