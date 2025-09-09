@@ -8,5 +8,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [post title](post url)
  - Yining - [my homework](www.1023.io)
- - Jane - [[my homework](https://www.notion.so/Machine-Learning-265a55082a57807087c9d2bffbd9e09c?source=copy_link)]
+ - Jane - [my homework](https://www.notion.so/Machine-Learning-265a55082a57807087c9d2bffbd9e09c?source=copy_link)
 
