@@ -12,6 +12,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Yiqi - [my homework](https://yiqi-5965.notion.site/Week1-2683627c4a6580ed80a2ef643e4beec2?source=copy_link)
  - Silvia - [my homework](https://www.notion.so/Silvia-Week-1-26a3dd0d875080db97a5d58b4623e5f6?source=copy_link)
  - Iris - [my homework](https://www.notion.so/intro-to-ml4a-2697c8dca34580f6b03dd9af23180fa8?source=copy_link)
- - Brenda - [my homework] (https://www.notion.so/Week-1-26a7aeda6b6b80c78c2bf44fa7f67ee0?source=copy_link)
+ - Brenda - [my homework](https://www.notion.so/Week-1-26a7aeda6b6b80c78c2bf44fa7f67ee0?source=copy_link)
 
 
