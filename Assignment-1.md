@@ -10,6 +10,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Yining - [my homework](www.1023.io)
  - Jane - [my homework](https://www.notion.so/Machine-Learning-265a55082a57807087c9d2bffbd9e09c?source=copy_link)
  - Yiqi - [my homework](https://yiqi-5965.notion.site/Week1-2683627c4a6580ed80a2ef643e4beec2?source=copy_link)
- - Silvia - [my homework](https://www.notion.so/Silvia-MLArt-2025Fall-26a3dd0d875080a188ded7603744568d?source=copy_link)
+ - Silvia - [my homework](https://www.notion.so/Silvia-Week-1-26a3dd0d875080db97a5d58b4623e5f6?source=copy_link)
 
 
