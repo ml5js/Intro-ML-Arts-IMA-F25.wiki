@@ -15,5 +15,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Brenda - [my homework](https://www.notion.so/Week-1-26a7aeda6b6b80c78c2bf44fa7f67ee0?source=copy_link)
  - Sara - [my homework](https://www.notion.so/Intro-to-ML-for-the-Arts-26995713d40780dba8e3cd344b004602?source=copy_link)
  - Jiawen - [my homework](https://www.notion.so/Assignment-1-265389131ceb809eae73f921b0c9e3c5?source=copy_link)
+ - Nina - [my homework](https://warp-amphibian-aff.notion.site/Introduction-to-Machine-Learning-for-the-Arts-26cbdcefed9c80f2a0efdddcf7808abf?source=copy_link)
 
 
