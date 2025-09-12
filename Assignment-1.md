@@ -7,7 +7,6 @@
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
  - Name - [post title](post url)
- - Yining - [my homework](www.1023.io)
  - Jane - [my homework](https://www.notion.so/Machine-Learning-265a55082a57807087c9d2bffbd9e09c?source=copy_link)
  - Yiqi - [my homework](https://yiqi-5965.notion.site/Week1-2683627c4a6580ed80a2ef643e4beec2?source=copy_link)
  - Silvia - [my homework](https://www.notion.so/Silvia-Week-1-26a3dd0d875080db97a5d58b4623e5f6?source=copy_link)
