@@ -18,5 +18,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Nina - [my homework](https://warp-amphibian-aff.notion.site/Introduction-to-Machine-Learning-for-the-Arts-26cbdcefed9c80f2a0efdddcf7808abf?source=copy_link)
  - Anna - [my homework](https://shrub-dragon-99e.notion.site/Assignment-1-26cc9252718580e99212d59a0361c29e?source=copy_link)
  - Vivian - [my homework](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week1)
+ - Shawn - [Assignment 1](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-1-Homework)
 
 
