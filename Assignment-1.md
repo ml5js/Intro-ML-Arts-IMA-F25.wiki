@@ -20,6 +20,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Shawn - [Assignment 1](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-1-Homework)
  - Fiona - [my homework](https://www.notion.so/Intro-to-Machine-Learning-26c36996dfd080b2aff4d482fc8ed6bf?source=copy_link)
  - Manling - [my homework](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/ai-peoples-guide-reflection.md)
+ - Xin - [Assignment1](https://www.notion.so/Assignment-1-268ccad6885280b8b498c8501ce76fd3?source=copy_link)
 
 
 
