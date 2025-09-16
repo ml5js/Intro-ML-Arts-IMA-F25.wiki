@@ -7,3 +7,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
  - Silvia - [Assignment 2](https://www.notion.so/Silvia-Week-2-26d3dd0d875080bebb1ae218e2159017?source=copy_link),[week2 hw ML](https://editor.p5js.org/Sitong_Zhou_Silvia/full/S3c6HmS7r3)
+
+ - Jane - [Homework](https://www.notion.so/Week-2-26ca55082a57808285b0e865ca333c3b?source=copy_link), [Guitar Tuner](https://editor.p5js.org/Janeliu13/full/dNgURAq8s)
