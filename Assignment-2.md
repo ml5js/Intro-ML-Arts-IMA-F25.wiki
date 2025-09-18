@@ -11,3 +11,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Jane - [Homework](https://www.notion.so/Week-2-26ca55082a57808285b0e865ca333c3b?source=copy_link), [Guitar Tuner](https://editor.p5js.org/Janeliu13/full/dNgURAq8s)
 
  - Jiawen - [Assignment 2](https://www.notion.so/Assignment-2-265389131ceb80268751e40baabb819e?source=copy_link), [color identify](https://editor.p5js.org/JiawenW/sketches/SXz6_yHrL)
+
+- Brenda - [Week 2] (https://www.notion.so/Week-2-2717aeda6b6b80469462f5dfa124755f?source=copy_link), [Week 2 - Brenda] (https://editor.p5js.org/my3037/full/ydWbZ40eW)
