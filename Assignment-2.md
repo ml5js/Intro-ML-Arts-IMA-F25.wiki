@@ -29,3 +29,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Manling - [Week 2 Assignment](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment2/Reading%20Reflection%20W2.md), [p5.js](https://editor.p5js.org/lneeym617/full/VKFdTkiwB)
 
 - Yiqi - [Week 2 Assignment](https://yiqi-5965.notion.site/Week2-2723627c4a65802c8cf3f316c34f6e71?source=copy_link)
+
+- Fiona - [Documentation](https://www.notion.so/Week-2-26c36996dfd08041ac80ea8e58185759?source=copy_link)
