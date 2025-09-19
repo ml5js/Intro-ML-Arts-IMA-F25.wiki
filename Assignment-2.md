@@ -21,3 +21,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Anna - [Week 2 blog](https://shrub-dragon-99e.notion.site/Assignment-2-270c925271858010a9a7fa7749cb3f4f?source=copy_link), [p5.js](https://editor.p5js.org/Anna_Tang/sketches/GwYBu6nFs)
 
 - Shawn - [Week 2 Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-2-Homework), [Teachable Machine Project & Documentation](https://shawnqiu6.wordpress.com/2025/09/19/introduction-to-machine-learning-in-the-arts-week-2-teachable-machine-experiment/)
+
+- Vivian - [Week2 blog post](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week2), [p5.js sketch](https://editor.p5js.org/VivianaviVi/sketches/w1rEP7o25)
