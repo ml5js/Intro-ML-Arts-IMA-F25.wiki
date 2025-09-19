@@ -16,6 +16,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Iris - [Week 2 blogs](https://www.notion.so/Reading-Reflection-2727c8dca34580cdbbcaee11d7b0811c?source=copy_link)
 
-- Sara - [Week 2 Homework](https://www.notion.so/Week-2-26c95713d407807193b4ef29dacc5db8?source=copy_link)
+- Sara - [Week 2 Homework](https://www.notion.so/Week-2-26c95713d407807193b4ef29dacc5db8?source=copy_link),[W2 p5js Paper Scissors Stone](https://editor.p5js.org/Sara-307/sketches/x8fEligxl)
 
 - Anna - [Week 2 blog](https://shrub-dragon-99e.notion.site/Assignment-2-270c925271858010a9a7fa7749cb3f4f?source=copy_link), [p5.js](https://editor.p5js.org/Anna_Tang/sketches/GwYBu6nFs)
