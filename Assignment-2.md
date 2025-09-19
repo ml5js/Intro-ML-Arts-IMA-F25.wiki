@@ -19,3 +19,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sara - [Week 2 Homework](https://www.notion.so/Week-2-26c95713d407807193b4ef29dacc5db8?source=copy_link), [W2 p5js Paper Scissors Stone](https://editor.p5js.org/Sara-307/sketches/x8fEligxl)
 
 - Anna - [Week 2 blog](https://shrub-dragon-99e.notion.site/Assignment-2-270c925271858010a9a7fa7749cb3f4f?source=copy_link), [p5.js](https://editor.p5js.org/Anna_Tang/sketches/GwYBu6nFs)
+
+- Shawn - [Week 2 Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-2-Homework), [Teachable Machine Project & Documentation](https://shawnqiu6.wordpress.com/2025/09/19/introduction-to-machine-learning-in-the-arts-week-2-teachable-machine-experiment/)
