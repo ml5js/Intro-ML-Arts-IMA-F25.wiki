@@ -30,4 +30,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Yiqi - [Week 2 Assignment](https://yiqi-5965.notion.site/Week2-2723627c4a65802c8cf3f316c34f6e71?source=copy_link)
 
-- Fiona - [Documentation](https://www.notion.so/Week-2-26c36996dfd08041ac80ea8e58185759?source=copy_link)
+- Fiona - [Week 2 Assignment](https://www.notion.so/Week-2-26c36996dfd08041ac80ea8e58185759?source=copy_link), [p5.js](https://editor.p5js.org/zw3421/sketches/ytpw61PYR)
