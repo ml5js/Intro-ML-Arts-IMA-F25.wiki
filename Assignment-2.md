@@ -26,4 +26,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Nina - [Week 2 Assignment](https://www.notion.so/Assignment-2-273bdcefed9c80cbb973ce54d6aa24bc), [p5.js](https://editor.p5js.org/Yigl00/sketches/xTgHuqkjm)
 
--Manling - [Week 2 Assignment], [p5.js](https://editor.p5js.org/lneeym617/full/VKFdTkiwB)
+- Manling - [Week 2 Assignment](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment2/Reading%20Reflection%20W2.md), [p5.js](https://editor.p5js.org/lneeym617/full/VKFdTkiwB)
