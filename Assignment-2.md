@@ -25,3 +25,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Vivian - [Week2 blog post](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week2), [p5.js sketch](https://editor.p5js.org/VivianaviVi/sketches/w1rEP7o25)
 
 - Nina - [Week 2 Assignment](https://www.notion.so/Assignment-2-273bdcefed9c80cbb973ce54d6aa24bc), [p5.js](https://editor.p5js.org/Yigl00/sketches/xTgHuqkjm)
+
+-Manling - [Week 2 Assignment], [p5.js](https://editor.p5js.org/lneeym617/full/VKFdTkiwB)
