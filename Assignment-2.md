@@ -14,7 +14,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Brenda - [Week 2](https://www.notion.so/Week-2-2717aeda6b6b80469462f5dfa124755f?source=copy_link), [Week 2 - Brenda](https://editor.p5js.org/my3037/full/ydWbZ40eW)
 
-- Iris - [Week 2 blogs](https://www.notion.so/Reading-Reflection-2727c8dca34580cdbbcaee11d7b0811c?source=copy_link)
+- Iris - [Week 2 blogs](https://www.notion.so/Reading-Reflection-2727c8dca34580cdbbcaee11d7b0811c?source=copy_link), [p5 sketch](https://editor.p5js.org/SihongShen/full/kmKf-mV51)
 
 - Sara - [Week 2 Homework](https://www.notion.so/Week-2-26c95713d407807193b4ef29dacc5db8?source=copy_link), [W2 p5js Paper Scissors Stone](https://editor.p5js.org/Sara-307/sketches/x8fEligxl)
 
