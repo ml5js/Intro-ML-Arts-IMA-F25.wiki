@@ -8,3 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Jiawen - [Assignment 3](https://www.notion.so/Assignment-3-265389131ceb805ca0f7d59d511cc1cf?source=copy_link), [ML_Assign3](https://editor.p5js.org/JiawenW/sketches/tQOuCnK1Q)
 - Silvia - [Assignment_3_HW](https://www.notion.so/Silvia-Week-3-2733dd0d8750807fbe01f5e81b40bbee?source=copy_link), [Week3_p5_hw](https://editor.p5js.org/Sitong_Zhou_Silvia/full/vglIU_gmn)
+- Jane [Assignment 3](https://www.notion.so/Week-3-273a55082a57808da82cf5438fe43615?source=copy_link), [Blowing Bubbles](https://editor.p5js.org/Janeliu13/full/9BNox9DEm)
