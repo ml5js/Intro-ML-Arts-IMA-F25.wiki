@@ -13,7 +13,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Anna [Assignment 3](https://shrub-dragon-99e.notion.site/Assignment-3-27ac92527185801e8d34e15d5a7d1ba8?source=copy_link), [week 3](https://editor.p5js.org/Anna_Tang/sketches/AA41nB8qX)
 - Yiqi [Assignment 3](https://yiqi-5965.notion.site/Week3-2783627c4a65809abbc5f3fccacd5126?source=copy_link), [p5 sketch](https://editor.p5js.org/yc5965/full/ucpQWC_VM)
 - Nina [Assignment 3](https://www.notion.so/Assignment-3-27abdcefed9c80fbbeacf2ba24d408dc), [p5 sketch](https://editor.p5js.org/Yigl00/sketches/5kFCsRcNL)
-- Iris [Assignment 3](https://www.notion.so/Reading-Reflection-27a7c8dca34580ed9a34e7de14c58802?source=copy_link), 
+- Iris [Assignment 3](https://www.notion.so/Reading-Reflection-27a7c8dca34580ed9a34e7de14c58802?source=copy_link), [sketch](https://editor.p5js.org/SihongShen/full/ny8Iz_9Py)
 - Sara [Assignment 3](https://www.notion.so/Week-3-27395713d407801c84b4d2aa40962101?source=copy_link), [p5 sketch](https://editor.p5js.org/Sara-307/sketches/KAq-4S6oq)
 - Shawn [Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Homework-%233),[P5 Project + Documentation](https://shawnqiu6.wordpress.com/2025/09/26/introduction-to-machine-learning-in-the-arts-week-2-body-segmentation-experiment/)
 - Vivian [Assignment3](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week3), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/zQNOLfy2x)
