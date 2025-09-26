@@ -6,10 +6,10 @@ Welcome to the Intro-ML-Arts-IMA-F25 wiki!
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
 * [Assignment 4](Assignment-4)
-* [ml5.js Project Step 1](ml5.js-Project-1)
-* [ml5.js Project Step 2](ml5.js-Project-2)
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
+* [Assignment 7](Assignment-6)
+* [Assignment 8](Assignment-6)
 
 ## Final
 
