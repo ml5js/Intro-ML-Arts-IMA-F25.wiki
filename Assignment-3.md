@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Shawn [Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Homework-%233),[P5 Project + Documentation](https://shawnqiu6.wordpress.com/2025/09/26/introduction-to-machine-learning-in-the-arts-week-2-body-segmentation-experiment/)
 - Vivian [Assignment3](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week3), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/zQNOLfy2x)
 - Fiona Huang [Assignment3](https://www.notion.so/Fiona-Huang-Week3-27a569c8fe3c8018b7d8cd9db8111646?source=copy_link), [p5 sketch](https://editor.p5js.org/shutonghuang1/full/LXSMqIEDa)
+- Fiona Wang [Assignment 3](https://www.notion.so/Week-3-27a36996dfd08092aac4fc6d86661409?source=copy_link),[p5 sketch](https://editor.p5js.org/zw3421/sketches/eUicWY3wO)
