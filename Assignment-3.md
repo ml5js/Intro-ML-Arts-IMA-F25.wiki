@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Iris [Assignment 3](https://www.notion.so/Reading-Reflection-27a7c8dca34580ed9a34e7de14c58802?source=copy_link), 
 - Sara [Assignment 3](https://www.notion.so/Week-3-27395713d407801c84b4d2aa40962101?source=copy_link), [p5 sketch](https://editor.p5js.org/Sara-307/sketches/KAq-4S6oq)
 - Shawn [Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Homework-%233),[P5 Project + Documentation](https://shawnqiu6.wordpress.com/2025/09/26/introduction-to-machine-learning-in-the-arts-week-2-body-segmentation-experiment/)
+- Vivian [Assignment3](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week3), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/zQNOLfy2x)
