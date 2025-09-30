@@ -6,3 +6,4 @@
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
+- Jiawen - [Assignment 4](https://www.notion.so/Assignment-4-27e389131ceb80ed8bd0cd40657abb79?source=copy_link), [Pac Man](https://editor.p5js.org/JiawenW/sketches/WdpOFssdK)
