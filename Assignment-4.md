@@ -9,4 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jiawen - [Assignment 4](https://www.notion.so/Assignment-4-27e389131ceb80ed8bd0cd40657abb79?source=copy_link), [Pac Man](https://editor.p5js.org/JiawenW/sketches/WdpOFssdK)
 - Iris - [Assignment 4](https://www.notion.so/week-4-27e7c8dca345808191ecf183fb92e395?source=copy_link)
 - Silvia - [Assignment 4](https://www.notion.so/Silvia-Week-4-27e3dd0d87508022bd79e7a3b8589985?source=copy_link), [Week 4 MLArt hw](https://editor.p5js.org/Sitong_Zhou_Silvia/full/k96LeNXaD)
-- Yiqi - [Assignment 4](https://yiqi-5965.notion.site/Week4-27b3627c4a65801fab72d717fa17b53a?source=copy_link),[p5js](https://editor.p5js.org/yc5965/full/NZxDbaQLC)
+- Yiqi - [Assignment 4](https://yiqi-5965.notion.site/Week4-27b3627c4a65801fab72d717fa17b53a?source=copy_link), [p5js](https://editor.p5js.org/yc5965/full/NZxDbaQLC)
