@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Shawn - [Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-4-Homework), [P5.js Project](https://shawnqiu6.wordpress.com/wp-admin/post.php?post=1498&action=edit)
 - Fiona Wang - [Assignment 4](https://www.notion.so/Week-4-28136996dfd0800dbfa6dc8007ff71d9?source=copy_link), [p5 Sketch](https://editor.p5js.org/zw3421/sketches/3zBAv_eKI)
 - Nina [Assignment 4](https://www.notion.so/Assignment-4-281bdcefed9c80f9bb8bcbd76dbcff84)
+- Sara [Assignment 4](https://www.notion.so/Week-4-28195713d40780f3acf7ef109cdc6992?source=copy_link)
