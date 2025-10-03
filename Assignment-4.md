@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jane - [Assignment 4](https://www.notion.so/Week-4-27ca55082a5780eb907fded9e1d9ad4b), [Paddle Ball](https://editor.p5js.org/Janeliu13/full/zKPzHSAiW)
 - Brenda - [Assignment 4](https://www.notion.so/Week-4-2807aeda6b6b80daa1cce215669ce17f?source=copy_link), [Week 4](https://editor.p5js.org/my3037/full/_iCODyFGa)
 - Anna = [Assignment 4](https://shrub-dragon-99e.notion.site/assignment-4-281c92527185807b8637f64f2235deb5?source=copy_link), [p5js](https://editor.p5js.org/Anna_Tang/sketches/NQBqfgyNo)
+- Shawn - [Written Response](https://github.com/S1H2A3-art/Machine-Learning-in-the-Arts/wiki/Week-4-Homework), [P5.js Project](https://shawnqiu6.wordpress.com/wp-admin/post.php?post=1498&action=edit)
