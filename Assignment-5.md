@@ -1,6 +1,6 @@
 ## Instructions
 1. Review [Week 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/05-face-modals/README.md).
-2. Complete the [assignment as described on the Week 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/05-face-modals/README.md#assignment-5) and post a link to your work below. (_**Due before next class**_)
+2. Complete the [assignment as described on the Week 5 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/05-face-modals/README.md#assignment-5) and post a link to your work below. (_**Due before next class**_)
 
 ## Post your work
 
