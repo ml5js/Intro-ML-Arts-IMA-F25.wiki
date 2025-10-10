@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sara - [Assignment 5](https://www.notion.so/Week-5-28895713d40780158148c1811f6e31ab?source=copy_link), [p5js sketch](https://editor.p5js.org/Sara-307/sketches/YT2buAQlS)
 - Iris [Assignment 5](https://www.notion.so/week-5-2887c8dca345806b94eafcfbd4fadb9b?source=copy_link), [sketch](https://editor.p5js.org/SihongShen/full/AxwIBUS-h)
 - Nina [Assignment 5](https://www.notion.so/Assignment-5-288bdcefed9c80cd93efcfebe25b5221), [sketch](https://editor.p5js.org/Yigl00/sketches/iobsagvlK)
+- Vivian-[Assignment 5](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week5), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/afmcqRVk1)
