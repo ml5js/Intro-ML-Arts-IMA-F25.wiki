@@ -1,6 +1,6 @@
 ## Instructions
 1. Review [Week 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/06-sound-classifier/README.md).
-2. Complete the [assignment as described on the Week 9 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/06-sound-classifier/README.md#assignment-6) and post a link to your work below. (_**Due before next class**_)
+2. Complete the [assignment as described on the Week 6 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/blob/main/06-sound-classifier/README.md#assignment-6) and post a link to your work below. (_**Due before next class**_)
 
 ## Post your work
 
