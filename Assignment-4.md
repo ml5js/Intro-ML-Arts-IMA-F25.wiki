@@ -19,4 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sara [Assignment 4](https://www.notion.so/Week-4-28195713d40780f3acf7ef109cdc6992?source=copy_link)
 - Manling Yang [Assignment 4](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment%204.md), [P5 Sketch](https://editor.p5js.org/lneeym617/full/PLLoE0I3Y)
 - Vivian [Assignment 4](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week4), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/Tf_mRBojJ)
-- Fiona Huang - [Assignment 4][https://www.notion.so/Fiona-Huang-Assignment4-281569c8fe3c808b8f5ec77e008ae795?source=copy_link]
+- Fiona Huang - [Assignment4](https://www.notion.so/Fiona-Huang-Assignment4-281569c8fe3c808b8f5ec77e008ae795?source=copy_link)
