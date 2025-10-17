@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Silvia - [Assignment 6](https://www.notion.so/Week-6-28e3dd0d875080128b70d7a445361d1e?source=copy_link), [p5.js week 6 hw](https://editor.p5js.org/Sitong_Zhou_Silvia/full/hKbhzTNwe)
 - Brenda - [Assignment 6](https://www.notion.so/Week-6-28e7aeda6b6b803fa286e91b5eeaf5a9?source=copy_link), [Week 6 Hw](https://editor.p5js.org/my3037/full/bXElx7w2-)
+- Yiqi - [Assignment 6](https://yiqi-5965.notion.site/Week6-2883627c4a65800bae85d53e0662ca48?source=copy_link), [p5js week 6](https://editor.p5js.org/yc5965/full/z0bPG-tWn)
