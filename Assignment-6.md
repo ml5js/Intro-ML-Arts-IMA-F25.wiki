@@ -14,5 +14,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jane - [Assignment 6](https://www.notion.so/Week-6-288a55082a5780bd8bbed1ff019a7f15?source=copy_link), [Weather](https://editor.p5js.org/Janeliu13/full/yTYXu-lzj)
 - Nina - [Assignment 6](https://www.notion.so/Assignment-6-28fbdcefed9c80c3ba79ed8242498d0b), [p5 sketch](https://editor.p5js.org/Yigl00/sketches/R4YUVYMBU)
 - Iris - [Assignment 6](https://www.notion.so/week-6-28e7c8dca34580b3a3c0de4a548a965f?source=copy_link), [p5 sketch](https://www.notion.so/week-6-28e7c8dca34580b3a3c0de4a548a965f?source=copy_link)
-- Manling - [Assignment 6](), [p5.js](https://editor.p5js.org/lneeym617/full/-omJfBZsF)
+- Manling - [Assignment 6](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment%206.md), [p5.js](https://editor.p5js.org/lneeym617/full/-omJfBZsF)
 - Shawn - [Documentation](https://shawnqiu6.wordpress.com/2025/10/17/introduction-to-machine-learning-in-the-arts-week-6-automatic-blessing-apparatus/), [Code](https://editor.p5js.org/Shawn_Qiu/sketches/0rFpnX17t)
