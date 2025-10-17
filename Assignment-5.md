@@ -20,4 +20,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Shawn - [Documentation](https://shawnqiu6.wordpress.com/2025/10/10/introduction-to-machine-learning-in-the-arts-week-5-self-portrait-2-0/),[p5.js code](https://editor.p5js.org/Shawn_Qiu/sketches/1XLHQpcBK)
 - Fiona - [Assignment 5](https://www.notion.so/Week-5-28836996dfd080f6ba6bc30d85283013?source=copy_link),[p5.js sketch](https://editor.p5js.org/zw3421/sketches/kOtQnq3no)
 - Manling - [Assignment 5](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment%205.md), [p5.js sketch](https://editor.p5js.org/lneeym617/full/49C-L2edW)
--Fiona Huang - [Assignment 5](https://www.notion.so/Fiona-Huang-Assignment5-28f569c8fe3c8043a6e3ce467f1dd7d6?source=copy_link)
+- Fiona Huang - [Assignment 5](https://www.notion.so/Fiona-Huang-Assignment5-28f569c8fe3c8043a6e3ce467f1dd7d6?source=copy_link)
