@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jiawen - [Assignment 6](https://www.notion.so/265389131ceb80309dfbfeb7983637bf?v=265389131ceb80f88a6f000c41b9f4f8&p=28f389131ceb809a8286ce35ce1c6bb2&pm=s), [Week6](https://editor.p5js.org/JiawenW/sketches/eerX4y8Ee)
 - Jane - [Assignment 6](https://www.notion.so/Week-6-288a55082a5780bd8bbed1ff019a7f15?source=copy_link), [Weather](https://editor.p5js.org/Janeliu13/full/yTYXu-lzj)
 - Nina - [Assignment 6](https://www.notion.so/Assignment-6-28fbdcefed9c80c3ba79ed8242498d0b), [p5 sketch](https://editor.p5js.org/Yigl00/sketches/R4YUVYMBU)
+- Iris - [Assignment 6](https://www.notion.so/week-6-28e7c8dca34580b3a3c0de4a548a965f?source=copy_link), [p5 sketch](https://www.notion.so/week-6-28e7c8dca34580b3a3c0de4a548a965f?source=copy_link)
