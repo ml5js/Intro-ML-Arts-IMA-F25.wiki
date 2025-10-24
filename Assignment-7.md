@@ -18,4 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Vivian - [Assignment 7](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week7), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/x21EG0-7Q)
 - Nina - [Assignment 7](https://www.notion.so/Assignment-7-296bdcefed9c804f9400e3df706f7a63), [p5 sketch](https://editor.p5js.org/Yigl00/sketches/lZYfP28GQ)
 - Sara - [Assignment 7](https://www.notion.so/Week-7-29695713d4078081ad83fed73a94d203?source=copy_link), [p5 sketch](https://editor.p5js.org/Sara-307/sketches/vSyyA3sma)
-- Manling - [Assignment 7](), [p5 skecth]()
+- Manling - [Assignment 7](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Assignment%207), [p5 skecth](https://editor.p5js.org/lneeym617/full/G69vSmRZN)
