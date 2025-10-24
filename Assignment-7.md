@@ -12,6 +12,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jane - [Assignment 7](https://www.notion.so/Week-7-291a55082a57809796cec0ff9e2a0451?source=copy_link), [Assignment 7](https://editor.p5js.org/Janeliu13/full/nV3RztLow)
 - Silvia - [Assignment 7](https://www.notion.so/Silvia-Week-7-28f3dd0d8750804f9198caede39ede2e?source=copy_link), [Week 7](https://editor.p5js.org/Sitong_Zhou_Silvia/full/vkymGRbRB)
 - Yiqi - [Assignment 7](https://yiqi-5965.notion.site/Week7-28f3627c4a6580d48f58c1c0c9567de8?source=copy_link), [p5js](https://editor.p5js.org/yc5965/full/Q6ZzRYG_N)
+- Anna - [Assignment 7](https://shrub-dragon-99e.notion.site/Assignment-7-296c9252718580f2939ed5bdf04a6403?source=copy_link), [p5](https://editor.p5js.org/Anna_Tang/sketches/l2ga46z5n)
 - Fiona Wang - [Assignment 7](https://www.notion.so/Week-7-29636996dfd0805ca11fca03b77719de?source=copy_link), [p5 sketch](https://editor.p5js.org/zw3421/sketches/S3WpB5I2R)
 - Iris - [Assignment 7](https://www.notion.so/week-7-2967c8dca34580a9b154d1aecc673302?source=copy_link), [sketch](https://editor.p5js.org/SihongShen/sketches/4QT73Ncbq)
 - Vivian - [Assignment 7](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week7), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/x21EG0-7Q)
