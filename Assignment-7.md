@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Brenda - [Assignment 7](https://www.notion.so/Week-7-2957aeda6b6b80c0af3cf4e9aa1bfea0?source=copy_link), [Week 7](https://editor.p5js.org/my3037/full/_yVp2SasM)
 - Jane - [Assignment 7](https://www.notion.so/Week-7-291a55082a57809796cec0ff9e2a0451?source=copy_link), [Assignment 7](https://editor.p5js.org/Janeliu13/full/nV3RztLow)
 - Silvia - [Assignment 7](https://www.notion.so/Silvia-Week-7-28f3dd0d8750804f9198caede39ede2e?source=copy_link), [Week 7](https://editor.p5js.org/Sitong_Zhou_Silvia/full/vkymGRbRB)
+- Yiqi - [Assignment 7](https://yiqi-5965.notion.site/Week7-28f3627c4a6580d48f58c1c0c9567de8?source=copy_link), [p5js](https://editor.p5js.org/yc5965/full/Q6ZzRYG_N)
