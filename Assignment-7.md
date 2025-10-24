@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Fiona Wang - [Assignment 7](https://www.notion.so/Week-7-29636996dfd0805ca11fca03b77719de?source=copy_link), [p5 sketch](https://editor.p5js.org/zw3421/sketches/S3WpB5I2R)
 - Iris - [Assignment 7](https://www.notion.so/week-7-2967c8dca34580a9b154d1aecc673302?source=copy_link), [sketch](https://editor.p5js.org/SihongShen/sketches/4QT73Ncbq)
 - Vivian - [Assignment 7](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week7), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/x21EG0-7Q)
+- Nina - [p5 sketch](https://editor.p5js.org/Yigl00/sketches/lZYfP28GQ)
