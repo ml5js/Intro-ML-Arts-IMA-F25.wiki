@@ -8,8 +8,8 @@ Welcome to the Intro-ML-Arts-IMA-F25 wiki!
 * [Assignment 4](Assignment-4)
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
-* [Assignment 7](Assignment-6)
-* [Assignment 8](Assignment-6)
+* [Assignment 7](Assignment-7)
+* [Assignment 8](Assignment-8)
 
 ## Final
 
