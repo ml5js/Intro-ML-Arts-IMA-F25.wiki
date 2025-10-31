@@ -1,6 +1,6 @@
 ## Instructions
-1. Review [Week 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/tree/main/09-llm).
-2. Complete the [assignment as described on the Week 9 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/tree/main/09-llm#assignment) and post a link to your work below. (_**Due before next class**_)
+1. Review [Week 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/tree/main/09-llms).
+2. Complete the [assignment as described on the Week 9 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/tree/main/09-llms#assignment) and post a link to your work below. (_**Due before next class**_)
 
 ## Post your work
 
