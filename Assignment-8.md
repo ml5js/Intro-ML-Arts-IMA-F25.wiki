@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sara - [Assignment 8](https://www.notion.so/Week-8-29d95713d40780f1bfc3d12e065ba142), [p5 sketch](https://editor.p5js.org/Sara-307/sketches/-1dENro5N)
 - Fiona Wang - [Assignment 8](https://www.notion.so/Week-8-29d36996dfd080da99bacda9a4660f77?source=copy_link), [p5 sketch](https://editor.p5js.org/zw3421/sketches/9cZw_Q6W4)
 - Yiqi - [Assignment 8](https://yiqi-5965.notion.site/Week8-29d3627c4a6580c38d1ad7cd91e0afdd?source=copy_link), [p5 sketch](https://editor.p5js.org/yc5965/full/Gwsb5o40s)
+- Shawn - [Documentation](https://shawnqiu6.wordpress.com/2025/10/31/introduction-to-machine-learning-in-the-arts-week-8-storyteller/)[Code](https://editor.p5js.org/Shawn_Qiu/sketches/Jx6XK4DR9)
