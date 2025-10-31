@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Shawn - [Documentation](https://shawnqiu6.wordpress.com/2025/10/31/introduction-to-machine-learning-in-the-arts-week-8-storyteller/),[Code](https://editor.p5js.org/Shawn_Qiu/sketches/Jx6XK4DR9)
 - Iris - [Assignment 8](https://www.notion.so/week-8-29d7c8dca3458061a60dfad01b0d1b77?source=copy_link), [sketch](https://editor.p5js.org/SihongShen/sketches/MguU7N8Cw)
 - Vivian - [Assignment 8](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week8), [p5 sketch](https://editor.p5js.org/VivianaviVi/sketches/MG_1gL4L_)
+- Manling  - [Assignment 8](), [p5 sketch]()
