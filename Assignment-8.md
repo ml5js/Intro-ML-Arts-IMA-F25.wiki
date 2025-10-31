@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jane - [Assignment 8](https://www.notion.so/Week-8-297a55082a5780758167cda4de7a5783?source=copy_link), [Doodle a story](https://editor.p5js.org/Janeliu13/full/s0pXjNGKr)
 - Silvia - [Assignment 8](https://www.notion.so/Silvia-Week-8-29b3dd0d8750809db64fc59200eecf9e?source=copy_link), [week 8 p5.js](https://editor.p5js.org/Sitong_Zhou_Silvia/full/IIMfLVtwT)
 - Brenda - [Assignment 8](https://www.notion.so/Week-8-29d7aeda6b6b80fba3cae5cae391dfb7?source=copy_link), [Week 8](https://editor.p5js.org/my3037/full/_s5tvJV0U)
+- Anna - [Assignment 8](https://shrub-dragon-99e.notion.site/Assignment-8-29dc92527185801c83edf0d7359e6daa?source=copy_link), [p5.js](https://editor.p5js.org/Anna_Tang/sketches/tCoMJokF6)
