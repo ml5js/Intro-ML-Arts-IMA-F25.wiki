@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Brenda - [Assignment 8](https://www.notion.so/Week-8-29d7aeda6b6b80fba3cae5cae391dfb7?source=copy_link), [Week 8](https://editor.p5js.org/my3037/full/_s5tvJV0U)
 - Anna - [Assignment 8](https://shrub-dragon-99e.notion.site/Assignment-8-29dc92527185801c83edf0d7359e6daa?source=copy_link), [p5.js](https://editor.p5js.org/Anna_Tang/sketches/tCoMJokF6)
 - Nina - [Assignment 8](https://www.notion.so/Assignment-8-29dbdcefed9c8039ba29d1e1816691df), [p5 sketch](https://editor.p5js.org/Yigl00/sketches/bP5UPI4UK)
+- Sara - [Assignment 8](https://www.notion.so/Week-8-29d95713d40780f1bfc3d12e065ba142), [p5 sketch](https://editor.p5js.org/Sara-307/sketches/-1dENro5N)
