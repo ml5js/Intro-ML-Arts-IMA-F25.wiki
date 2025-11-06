@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Silvia - [Assignment 9](https://www.notion.so/Silvia-Week-9-2a13dd0d87508064b89dd4c5ef35a38c?source=copy_link), [Chat with GPT](https://chatgpt.com/share/6909521b-4c60-8002-a359-9b9a0c7b21c5)
 - Jane - [Assignment 9](https://www.notion.so/Week-9-29da55082a5780cab253f2a308889d21?source=copy_link), [Greeting Card Generator (collab with Claude)](https://editor.p5js.org/Janeliu13/full/Zez5CaQCW)
+- Iris - [Assignment 9](https://www.notion.so/week-9-2a37c8dca34580cb9009eb8c992ff196?source=copy_link), [Gemini API + p5, collab with GPT](https://editor.p5js.org/SihongShen/full/q1v0B-abO)
