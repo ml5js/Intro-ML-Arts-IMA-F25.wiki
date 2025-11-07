@@ -18,4 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yiqi - [Assignment 9](https://yiqi-5965.notion.site/Week9-2a43627c4a65803da178f620ef88cd16?source=copy_link), [Gemini API + p5](https://editor.p5js.org/yc5965/full/2gx6JFwA_)
 - Shawn - [documentation](https://s1h2a3-art.github.io/Front-End-Web/Midterm/Pages/Project_Pages/At_the_Dawn_of_the_World/index.html?project=At%20the%20Dawn%20of%20the%20World), [code](https://github.com/S1H2A3-art/Front-End-Web/tree/main/Midterm/Pages/Project_Pages/At_the_Dawn_of_the_World)
 - Fiona Huang - [Assignment 9](https://www.notion.so/Fiona-Huang-Assignment-9-LLMS-2a4569c8fe3c80d28eacf6b67230fc7a?source=copy_link), [Gemini API](http://localhost:3000/)
-Manling - [Assignment 9](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/wiki/Assignment-8), [p5 sketch](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/wiki/Assignment-8)
+- Manling - [Assignment 9](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/wiki/Assignment-8), [p5 sketch](https://github.com/ml5js/Intro-ML-Arts-IMA-F25/wiki/Assignment-8)
