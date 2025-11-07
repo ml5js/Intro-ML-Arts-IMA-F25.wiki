@@ -13,4 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Brenda - [Assignment 9](https://www.notion.so/Week-9-2a47aeda6b6b800b9994e9ad6d66ba51?source=copy_link), [Chat with GPT](https://chatgpt.com/share/690d406e-6be4-800e-8512-3df5147968ef)
 - Sara - [Assignment 9](https://www.notion.so/Week-9-2a495713d407808ebb8fe43bae9f27f7?source=copy_link), [Gemini API + p5: blind poem, collab with GPT](https://editor.p5js.org/Sara-307/full/HufT3kbwM)
 - Jiawen - [Assignment 9](https://www.notion.so/Assignment-9-2a4389131ceb805194bbdab7cf0e6e4d?source=copy_link), [Chat with GPT (WebGL)](https://chatgpt.com/canvas/shared/690d92b0e5908191b8d0d2f3418f1a30)
-- Nina - [Assignment 9](https://www.notion.so/Assignment-9-2a4bdcefed9c80cebac5f6d66596f063),[Chat with GPT result](https://editor.p5js.org/Yigl00/sketches/2tyhTYqkL)
+- Nina - [Assignment 9](https://www.notion.so/Assignment-9-2a4bdcefed9c80cebac5f6d66596f063), [Chat with GPT result](https://editor.p5js.org/Yigl00/sketches/2tyhTYqkL)
