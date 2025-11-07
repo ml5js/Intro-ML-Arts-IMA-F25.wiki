@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jiawen - [Assignment 9](https://www.notion.so/Assignment-9-2a4389131ceb805194bbdab7cf0e6e4d?source=copy_link), [Chat with GPT (WebGL)](https://chatgpt.com/canvas/shared/690d92b0e5908191b8d0d2f3418f1a30)
 - Nina - [Assignment 9](https://www.notion.so/Assignment-9-2a4bdcefed9c80cebac5f6d66596f063), [Chat with GPT result](https://editor.p5js.org/Yigl00/sketches/2tyhTYqkL)
 - Vivian - [Assignment 9](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week9), [Gemini API + p5drawing](https://editor.p5js.org/VivianaviVi/full/sjdlUCRXz)
+- Yiqi - [Assignment 9](https://yiqi-5965.notion.site/Week9-2a43627c4a65803da178f620ef88cd16?source=copy_link), [Gemini API + p5](https://editor.p5js.org/yc5965/full/2gx6JFwA_)
