@@ -5,7 +5,7 @@ This can mean something different for each project. If you are not sure how to d
 12:20
 * Setup and Preparation
 
-### Group A Presenters: 12:40-1:40
+### Group A Presenters: 5:20 - 6:40
 
 
-### Group B Presenters: 2:00 - 3:00pm
+### Group B Presenters: 7:00 - 8:20pm
