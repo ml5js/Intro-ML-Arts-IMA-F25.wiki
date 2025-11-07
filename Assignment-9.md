@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jane - [Assignment 9](https://www.notion.so/Week-9-29da55082a5780cab253f2a308889d21?source=copy_link), [Greeting Card Generator (collab with Claude)](https://editor.p5js.org/Janeliu13/full/Zez5CaQCW)
 - Iris - [Assignment 9](https://www.notion.so/week-9-2a37c8dca34580cb9009eb8c992ff196?source=copy_link), [Gemini API + p5, collab with GPT](https://editor.p5js.org/SihongShen/full/q1v0B-abO)
 - Brenda - [Assignment 9](https://www.notion.so/Week-9-2a47aeda6b6b800b9994e9ad6d66ba51?source=copy_link), [Chat with GPT](https://chatgpt.com/share/690d406e-6be4-800e-8512-3df5147968ef)
+- Sara - [Assignment 9](https://www.notion.so/Week-9-2a495713d407808ebb8fe43bae9f27f7?source=copy_link), [Gemini API + p5:blind poem, collab with GPT](https://drive.google.com/file/d/1v2pPNPT4AgoaLlLSNMnMgMg7AGEpo3vc/view?usp=sharing)
