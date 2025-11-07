@@ -14,4 +14,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sara - [Assignment 9](https://www.notion.so/Week-9-2a495713d407808ebb8fe43bae9f27f7?source=copy_link), [Gemini API + p5: blind poem, collab with GPT](https://editor.p5js.org/Sara-307/full/HufT3kbwM)
 - Jiawen - [Assignment 9](https://www.notion.so/Assignment-9-2a4389131ceb805194bbdab7cf0e6e4d?source=copy_link), [Chat with GPT (WebGL)](https://chatgpt.com/canvas/shared/690d92b0e5908191b8d0d2f3418f1a30)
 - Nina - [Assignment 9](https://www.notion.so/Assignment-9-2a4bdcefed9c80cebac5f6d66596f063), [Chat with GPT result](https://editor.p5js.org/Yigl00/sketches/2tyhTYqkL)
--Vivian - [Assignment 9](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week9), [Gemini API + p5](https://editor.p5js.org/VivianaviVi/full/sjdlUCRXz)
+- Vivian - [Assignment 9](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/week9), [Gemini API + p5](https://editor.p5js.org/VivianaviVi/full/sjdlUCRXz)
