@@ -11,8 +11,6 @@ Welcome to the Intro-ML-Arts-IMA-F25 wiki!
 * [Assignment 7](Assignment-7)
 * [Assignment 8](Assignment-8)
 * [Assignment 9](Assignment-9)
-* [Assignment 10](Assignment-10)
-* [Assignment 11](Assignment-11)
 
 ## Final
 
