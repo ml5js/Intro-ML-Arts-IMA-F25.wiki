@@ -5,3 +5,4 @@
 
 - Name -- [blog title](post url), [slides title](slides URL)
 - Silvia -- [Final Proposals](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
+- Iris -- [Proposal](https://www.notion.so/week-10-2aa7c8dca3458037a173ecac974c81f1?source=copy_link)
