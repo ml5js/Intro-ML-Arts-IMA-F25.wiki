@@ -8,3 +8,4 @@
 - Iris -- [Proposal](https://www.notion.so/week-10-2aa7c8dca3458037a173ecac974c81f1?source=copy_link)
 - Jiawen-- [Final Proposal](https://www.notion.so/Assignment-10-2ab389131ceb8059a877e353c5276116?source=copy_link), [Intro to ML Final Project Proposal](https://docs.google.com/presentation/d/1oxhGa4yNnOI2IZeCvNauNdL-KA8o7zGaxOvQPPLWLy0/edit?usp=sharing)
 - Anna -- [Final Project Proposal](https://shrub-dragon-99e.notion.site/Assignment-10-Final-Project-Proposal-2abc925271858086b6aacb10b6b11313?source=copy_link)
+- Jane & Fiona -- [Final Proposal](https://www.notion.so/Week-10-2aaa55082a57807388d4f669408353cd?source=copy_link)
