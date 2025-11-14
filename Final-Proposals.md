@@ -15,3 +15,4 @@
 - Vivian -- [Final Proposal](https://www.canva.com/design/DAG4Ve4FpVg/44CbqKF43t-28mgKwu2FvQ/edit?utm_content=DAG4Ve4FpVg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), [blog post](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/final-proposal)
 - Shawn --[Final Proposal](https://s1h2a3-art.github.io/Front-End-Web/Midterm/Pages/Project_Pages/The_Thinker/index.html?project=The%20Thinker)
 - Manling --[Final Project Proposal](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Final%20Project%20Proposal.md)
+- Yiqi -- [Final Project Proposal](https://yiqi-5965.notion.site/Proposal-2ab3627c4a65800eac9dccf2597ce311?source=copy_link)
