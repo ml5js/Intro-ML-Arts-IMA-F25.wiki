@@ -11,3 +11,4 @@
 - Jane & Fiona -- [Final Proposal](https://www.notion.so/Week-10-2aaa55082a57807388d4f669408353cd?source=copy_link)
 - Nina -- [Final Proposal](https://www.notion.so/Final-Proposal-2abbdcefed9c800db0c2edbd3bbbf7fd)
 - Sara -- [Final Proposal](https://www.notion.so/Week-10-2ab95713d40780a1907dc4e206550b34), [Slides](https://docs.google.com/presentation/d/1hCU0YF03rPa_i-ikUyBgk8HI9uR1w7aBMo5_Wl8zGgI/edit?usp=sharing)
+- Vivian -- [Final Proposal](https://www.canva.com/design/DAG4Ve4FpVg/44CbqKF43t-28mgKwu2FvQ/edit?utm_content=DAG4Ve4FpVg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
