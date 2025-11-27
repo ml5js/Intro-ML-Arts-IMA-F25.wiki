@@ -6,6 +6,7 @@
 ## Thursday, 12/12
 
 - 👋 Welcome!
+- Your name, [Project Demo Link](), [Slides Link]()
 
 - 🌒 BREAK
 
