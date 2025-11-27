@@ -6,7 +6,7 @@
 ## Thursday, 12/5
 
 - 👋 Welcome! 5:20 - 5:25
-- Your name, [project link / Slides link]()
+- Your name, [Project link / Slides link]()
 
 - 🌒 BREAK 6:40 - 6:50
 
