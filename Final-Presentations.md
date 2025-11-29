@@ -14,4 +14,4 @@
 - 🙏 Thank you!
 
 
-- Silvia Zhou [[Project link / Slides link](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)]()
+- Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
