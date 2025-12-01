@@ -9,6 +9,7 @@
 - Your name, [Project link / Slides link]()
 - Sara
 - Iris
+- Nina
 - 🌒 BREAK 6:40 - 6:50
 
 - 🙏 Thank you!
