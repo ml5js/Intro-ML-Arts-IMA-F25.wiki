@@ -8,7 +8,7 @@
 - 👋 Welcome! 5:20 - 5:25
 - Your name, [Project link / Slides link]()
 - Sara
-- Iris
+- Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), documentation
 - Nina
 - 🌒 BREAK 6:40 - 6:50
 - Fiona Huang
