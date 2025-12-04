@@ -10,10 +10,8 @@
 - Sara
 - Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), documentation
 - Nina
+- Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - 🌒 BREAK 6:40 - 6:50
 - Fiona Huang
 - Jiawen [Slides link](https://docs.google.com/presentation/d/1X6cU3QrKv5smy5eTbV7TbS43H1gnSNMxpFIhnsWguuU/edit?slide=id.g3ad41a2cd66_0_38#slide=id.g3ad41a2cd66_0_38)
 - 🙏 Thank you!
-
-
-- Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
