@@ -12,7 +12,7 @@
 - Nina
 - 🌒 BREAK 6:40 - 6:50
 - Fiona Huang
-- Jiawen
+- Jiawen [Slides link](https://docs.google.com/presentation/d/1X6cU3QrKv5smy5eTbV7TbS43H1gnSNMxpFIhnsWguuU/edit?slide=id.g3ad41a2cd66_0_38#slide=id.g3ad41a2cd66_0_38)
 - 🙏 Thank you!
 
 
