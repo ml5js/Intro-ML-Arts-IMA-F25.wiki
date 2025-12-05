@@ -19,5 +19,5 @@
 - Fiona Huang [Project link ](https://aistudio.google.com/apps/drive/1gJ2A6_r-48NY7hZPSXyL0OD1PkHhw1_r?fullscreenApplet=true&showPreview=true&showAssistant=true)
 - Yiqi, [slides link](https://docs.google.com/presentation/d/1adHN7fY-dDq_JC1Axm9yWQ3qIQNQjhmnOnMjpkFJKpI/edit?usp=sharing)
 - Jiawen [Slides link](https://docs.google.com/presentation/d/1X6cU3QrKv5smy5eTbV7TbS43H1gnSNMxpFIhnsWguuU/edit?slide=id.g3ad41a2cd66_0_38#slide=id.g3ad41a2cd66_0_38),[Documentation link](https://www.notion.so/Assignment-11-2c0389131ceb80a59d4ee43eb7ed4192?source=copy_link)
-- Manling [Project](http://10.20.65.99:3000/), [Documentation](https://docs.google.com/document/d/1-gJCV-FAmKt5_Yq21qW_x7ucgLYGhAZ4P2oWqsiybCA/edit?usp=sharing)
+- Manling [Project](http://10.20.65.99:3000/), [Documentation](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Final%20Project/Final%20Documentation.md)
 - 🙏 Thank you!
