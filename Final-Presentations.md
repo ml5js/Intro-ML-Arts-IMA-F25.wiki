@@ -7,7 +7,7 @@
 
 - 👋 Welcome! 5:20 - 5:25
 - Your name, [Project link / Slides link]()
-- Sara
+- Sara, [Documentation](https://www.notion.so/Final-Project-Documentation-2c095713d407803b8e34ee67edb16337)
 - Jane & Fiona, [Digital Archive](https://editor.p5js.org/Janeliu13/full/GWHUeLn44),[Digital Memories](https://editor.p5js.org/zw3421/full/d6MEk9UwS)|[Slideshow](https://www.canva.com/design/DAG6ZESsFyM/QVT4mXeMDCOU1wFLGqC4GQ/edit?utm_content=DAG6ZESsFyM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), [code](https://github.com/SihongShen/MONOMYTH.exe), documentation
 - Nina - [project link](https://editor.p5js.org/Yigl00/sketches/XqSrQ1TDA)
