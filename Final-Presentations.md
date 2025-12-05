@@ -9,7 +9,7 @@
 - Your name, [Project link / Slides link]()
 - Sara
 - Jane & Fiona, [Digital Archive](https://editor.p5js.org/Janeliu13/full/GWHUeLn44),[Digital Memories](https://editor.p5js.org/zw3421/full/d6MEk9UwS)|[Slideshow](https://www.canva.com/design/DAG6ZESsFyM/QVT4mXeMDCOU1wFLGqC4GQ/edit?utm_content=DAG6ZESsFyM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), documentation
+- Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), [code](https://github.com/SihongShen/MONOMYTH.exe), documentation
 - Nina - [project link](https://editor.p5js.org/Yigl00/sketches/XqSrQ1TDA)
 - Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - 🌒 BREAK 6:40 - 6:50
