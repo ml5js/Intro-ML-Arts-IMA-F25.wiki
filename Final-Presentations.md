@@ -9,7 +9,7 @@
 - Your name, [Project link / Slides link]()
 - Sara
 - Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), documentation
-- Nina
+- Nina - [project link](https://editor.p5js.org/Yigl00/sketches/XqSrQ1TDA)
 - Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - 🌒 BREAK 6:40 - 6:50
 - Fiona Huang
