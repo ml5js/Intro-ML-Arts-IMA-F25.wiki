@@ -16,7 +16,7 @@
 - Vivian [Presentation slides](https://www.canva.com/design/DAG6bM49hNc/7HBlEEXiAPlJ-sSQdM9hsQ/edit?utm_content=DAG6bM49hNc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), [Final Project](https://mystic-ink-tarot.vercel.app/), [Final Documentation](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/final-mystic-ink-tarot)
 - 🌒 BREAK 6:40 - 6:50
 - Shawn Qiu [project link](https://s1h2a3-art.github.io/Front-End-Web/Portfolio%20Website/Pages/Explorer_Page/Explorer.html)
-- Fiona Huang
+- Fiona Huang [Project link ](https://aistudio.google.com/apps/drive/1gJ2A6_r-48NY7hZPSXyL0OD1PkHhw1_r?fullscreenApplet=true&showPreview=true&showAssistant=true)
 - Yiqi, [slides link](https://docs.google.com/presentation/d/1adHN7fY-dDq_JC1Axm9yWQ3qIQNQjhmnOnMjpkFJKpI/edit?usp=sharing)
 - Jiawen [Slides link](https://docs.google.com/presentation/d/1X6cU3QrKv5smy5eTbV7TbS43H1gnSNMxpFIhnsWguuU/edit?slide=id.g3ad41a2cd66_0_38#slide=id.g3ad41a2cd66_0_38),[Documentation link](https://www.notion.so/Assignment-11-2c0389131ceb80a59d4ee43eb7ed4192?source=copy_link)
 - Manling [Project](http://10.20.65.99:3000/), [Documentation](https://docs.google.com/document/d/1-gJCV-FAmKt5_Yq21qW_x7ucgLYGhAZ4P2oWqsiybCA/edit?usp=sharing)
