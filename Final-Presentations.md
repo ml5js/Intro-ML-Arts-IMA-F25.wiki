@@ -12,9 +12,9 @@
 - Brenda + Anna [Slideshow](https://www.figma.com/slides/vI2BEBoVFz53YDKKX0PMor/Untitled?node-id=21-46&t=1GngUpP5jVyi848C-1), [repo link](https://github.com/anna-wynn/ML-wynner/tree/main/Finalll/Finalll)
 - Nina [project link](https://editor.p5js.org/Yigl00/sketches/XqSrQ1TDA), [Slides](https://docs.google.com/presentation/d/1AB66lr8gMtbBDyEvd6kNjYh8A1N7xuTBP7UU-I5Nxu8/edit?usp=sharing), [documentation](https://www.notion.so/String-A-Nette-User-Undetected-Documentation-2c0bdcefed9c80aa8e21e2954ebebe12?pvs=10)
 - Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), [code](https://github.com/SihongShen/MONOMYTH.exe), [demo video](https://drive.google.com/file/d/10gmjDOMBvwuyDPOTBPQgXZKpNOFP_T5l/view?usp=drive_link), documentation
-- Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - Vivian [Presentation slides](https://www.canva.com/design/DAG6bM49hNc/7HBlEEXiAPlJ-sSQdM9hsQ/edit?utm_content=DAG6bM49hNc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), [Final Project](https://mystic-ink-tarot.vercel.app/), [Final Documentation](https://sites.google.com/nyu.edu/vivian-ima-wonderland/machine-learning-for-the-arts/final-mystic-ink-tarot)
 - 🌒 BREAK 6:40 - 6:50
+- Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - Shawn Qiu [project link](https://s1h2a3-art.github.io/Front-End-Web/Portfolio%20Website/Pages/Explorer_Page/Explorer.html)
 - Fiona Huang [Project link ](https://aistudio.google.com/apps/drive/1gJ2A6_r-48NY7hZPSXyL0OD1PkHhw1_r?fullscreenApplet=true&showPreview=true&showAssistant=true)
 - Yiqi, [slides link](https://docs.google.com/presentation/d/1adHN7fY-dDq_JC1Axm9yWQ3qIQNQjhmnOnMjpkFJKpI/edit?usp=sharing)
