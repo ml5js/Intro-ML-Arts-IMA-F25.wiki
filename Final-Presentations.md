@@ -8,7 +8,7 @@
 - 👋 Welcome! 5:20 - 5:25
 - Your name, [Project link / Slides link]()
 - Sara, [Documentation](https://www.notion.so/Final-Project-Documentation-2c095713d407803b8e34ee67edb16337)
-- Jane & Fiona, [Digital Archive](https://editor.p5js.org/Janeliu13/full/GWHUeLn44),[Digital Memories](https://editor.p5js.org/zw3421/full/d6MEk9UwS)|[Slideshow](https://www.canva.com/design/DAG6ZESsFyM/QVT4mXeMDCOU1wFLGqC4GQ/edit?utm_content=DAG6ZESsFyM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- Jane & Fiona, [Digital Archive](https://editor.p5js.org/Janeliu13/full/GWHUeLn44),[Digital Memories](https://editor.p5js.org/zw3421/full/d6MEk9UwS)|[Slideshow](https://www.canva.com/design/DAG6ZESsFyM/QVT4mXeMDCOU1wFLGqC4GQ/edit?utm_content=DAG6ZESsFyM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), [Documentation Writeup](https://www.notion.so/Week-12-2c2a55082a5780b2859fc0922f1690c4?source=copy_link)
 - Brenda + Anna [Slideshow](https://www.figma.com/slides/vI2BEBoVFz53YDKKX0PMor/Untitled?node-id=21-46&t=1GngUpP5jVyi848C-1), [repo link](https://github.com/anna-wynn/ML-wynner/tree/main/Finalll/Finalll)
 - Nina [project link](https://editor.p5js.org/Yigl00/sketches/XqSrQ1TDA), [Slides](https://docs.google.com/presentation/d/1AB66lr8gMtbBDyEvd6kNjYh8A1N7xuTBP7UU-I5Nxu8/edit?usp=sharing), [documentation](https://www.notion.so/String-A-Nette-User-Undetected-Documentation-2c0bdcefed9c80aa8e21e2954ebebe12?pvs=10)
 - Iris, [project link](https://sihongshen.github.io/MONOMYTH.exe/), [code](https://github.com/SihongShen/MONOMYTH.exe), [demo video](https://drive.google.com/file/d/10gmjDOMBvwuyDPOTBPQgXZKpNOFP_T5l/view?usp=drive_link), documentation
