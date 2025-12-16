@@ -16,7 +16,7 @@
 - 🌒 BREAK 6:40 - 6:50
 - Silvia Zhou [Final Project Documentation/Slides](https://www.notion.so/InScent-2aa3dd0d875080f893f2d8da146a9342?source=copy_link)
 - Shawn Qiu [project link](https://s1h2a3-art.github.io/Front-End-Web/Portfolio%20Website/Pages/Explorer_Page/Explorer.html),[The Thinker Documentation](https://s1h2a3-art.github.io/Front-End-Web/Portfolio%20Website/Pages/Project_Pages/The_Thinker/index.html?project=The%20Thinker),[Portfolio Website Documentation](https://s1h2a3-art.github.io/Front-End-Web/Portfolio%20Website/Pages/Project_Pages/Portfolio_Website/index.html?project=Portfolio%20Website)
-- Fiona Huang [Project link ](https://aistudio.google.com/apps/drive/1gJ2A6_r-48NY7hZPSXyL0OD1PkHhw1_r?fullscreenApplet=true&showPreview=true&showAssistant=true)
+- Fiona Huang [Project link ](https://aistudio.google.com/apps/drive/1gJ2A6_r-48NY7hZPSXyL0OD1PkHhw1_r?fullscreenApplet=true&showPreview=true&showAssistant=true),[Documentation](https://www.notion.so/Coral-OS-2c0569c8fe3c802ea0ecc3eeb97e8dff?source=copy_link)
 - Yiqi, [slides link](https://docs.google.com/presentation/d/1adHN7fY-dDq_JC1Axm9yWQ3qIQNQjhmnOnMjpkFJKpI/edit?usp=sharing)
 - Jiawen [Slides link](https://docs.google.com/presentation/d/1X6cU3QrKv5smy5eTbV7TbS43H1gnSNMxpFIhnsWguuU/edit?slide=id.g3ad41a2cd66_0_38#slide=id.g3ad41a2cd66_0_38),[Documentation link](https://www.notion.so/Assignment-11-2c0389131ceb80a59d4ee43eb7ed4192?source=copy_link)
 - Manling [Project](http://10.20.65.99:3000/), [Documentation](https://github.com/lneeym/ManlingYang_Blog_MachineLearning4Arts/blob/main/Final%20Project/Final%20Documentation.md)
